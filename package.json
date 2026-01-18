@@ -1,0 +1,23 @@
+{
+  "name": "typescript-express-setup",
+  "version": "1.0.0",
+  "main": "./output/index.js",
+  "license": "ISC",
+  "scripts": {
+    "dev": "npx nodemon",
+    "build": "tsc --project tsconfig.node.json",
+    "start": "node output/index.js"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.0.9",
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "typescript": "^5.9.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
